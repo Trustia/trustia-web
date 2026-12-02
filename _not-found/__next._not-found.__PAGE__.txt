@@ -1,48 +1,53 @@
 1:"$Sreact.fragment"
-2:I[97367,["/_next/static/chunks/2a0binfwjn169.js"],"OutletBoundary"]
+2:I[97367,["/_next/static/chunks/2r-dabl-4g804.js"],"OutletBoundary"]
 3:"$Sreact.suspense"
-7:I[97367,["/_next/static/chunks/2a0binfwjn169.js"],"ViewportBoundary"]
-8:I[97367,["/_next/static/chunks/2a0binfwjn169.js"],"MetadataBoundary"]
+7:I[97367,["/_next/static/chunks/2r-dabl-4g804.js"],"ViewportBoundary"]
+8:I[97367,["/_next/static/chunks/2r-dabl-4g804.js"],"MetadataBoundary"]
 6:X
-27:X
-27:C
-0:{"buildId":"XQyMH5BjxwOdNWciuFENn","data":[{"rsc":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":"$@5","staleTime":"$6","varyParams":null},{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L7",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","2",{"name":"theme-color","content":"#1c1813"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L8",null,{"children":["$","$3",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"TRUSTIA AI — Seviye 4 Yerli Robotaksi ve Askeri İKA Otonomi Platformu"}],["$","meta","1",{"name":"description","content":"Trustia AI (v4.7 Enterprise); şehir içi ticari Robotaksi filoları (SAIC Maxus MIFA 7, Hyundai Ioniq 5 E-GMP) ve kritik otonom platformlar için ISO 26262 ASIL-D, IEEE 2846 RSS, UN R155/R156/R157, CenterPoint 3B BEV ONNX, Cybercab E2E & 1oo2D kalkanı, 3D LiDAR SLAM ve 1.340 + 21 testle (1.361 test %100 yeşil, 212 Python / 40.160+ satır) doğrulanmış Seviye-4 yerli otonomi yazılım platformudur. ASELSAN (#0050569) & STM Tedarikçi Kütüğü, OIN 2.0 (#f1e44576), AB Komisyonu (PIC: 861711529), EIT Urban Mobility (CUS15554), Teknopark İstanbul HASAT 2026 ve İTO BTM tescilli."}],["$","link","2",{"rel":"author","href":"https://trustia.com.tr"}],["$","meta","3",{"name":"author","content":"Murat Furkan Bayram — Trustia AI"}],["$","meta","4",{"name":"keywords","content":"TRUSTIA AI,Trustia,Trustia Teknoloji,Murat Furkan Bayram,otonomi yazılımı,robotaksi,yerli robotaksi,SAIC Maxus MIFA 7 Robotaksi,Hyundai Ioniq 5 Robotaksi,seviye 4 otonom sürüş,insansız kara aracı,İKA otonomi,IEEE 2846 RSS,ISO 21448 SOTIF,UN ECE R155 R156 R157,AB 2022/1426 Otonom Araç Yönetmeliği,Frenet Lattice Planner,Model Predictive Control MPC,Lanelet2 HD Map,IEEE 1588 PTP LiDAR Deskewing,CARLA 0.9.15 Simülasyon Köprüsü,V2X,C-V2X,GPS-denied navigation,3D NDT SLAM,400 Hz ESKF,Hybrid A*,SAE J3016 Seviye 4,ISO 26262 ASIL-D,SAE JAUS AS6091,ROS 2 Humble,CAN FD bridge,ASELSAN Onaylı Tedarikçi #0050569,STM Savunma Teknolojileri Tedarikçi,İTO BTM Fulya,Teknopark İstanbul Cube Incubation,Teknopark İstanbul HASAT 2026,YTÜ Yıldız Teknopark,KOSGEB İleri Girişimci KSB01UGE0115153370,BTK L2zPtN4X1ZJ,Avrupa Komisyonu PIC 861711529,EIT Urban Mobility CUS15554,Open Invention Network OIN #f1e44576"}],["$","meta","5",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","6",{"name":"creator","content":"Trustia AI"}],["$","meta","7",{"name":"publisher","content":"Trustia AI"}],["$","meta","8",{"name":"robots","content":"index, follow"}],["$","meta","9",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],"$L9","$La","$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23"]}]}]}],null]}],"isPartial":"$@24","staleTime":"$6","varyParams":null},{"rsc":"$L25","isPartial":"$@26","staleTime":"$6","varyParams":"$27"}],"isUpgradeableISRFallback":false,"a":"$@28","rootVaryParams":null,"needsRuntimeRequest":"$@29"}
-2a:I[27201,["/_next/static/chunks/2a0binfwjn169.js"],"IconMark"]
-2b:I[39756,["/_next/static/chunks/2a0binfwjn169.js"],"default"]
-2c:I[37457,["/_next/static/chunks/2a0binfwjn169.js"],"default"]
+9:T4a0,TRUSTIA AI,Trustia,Trustia AI Technologies,Trustia Teknoloji,Murat Furkan Bayram,otonomi yazılımı,robotaksi,yerli robotaksi,SAIC Maxus MIFA 7 Robotaksi,Hyundai Ioniq 5 Robotaksi,seviye 4 otonom sürüş,insansız kara aracı,İKA otonomi,nuScenes 3D LiDAR Benchmark,10.000 Senaryo ISO 21448 SOTIF,MuJoCo OptiX 4K60 SIL,CERN Zenodo DOI 10.5281/zenodo.24393769,CenterPoint 3D BEV ONNX,Cybercab E2E 1oo2D Safety Shield,IEEE 2846 RSS,ISO 21448 SOTIF,UN ECE R155 R156 R157,AB 2022/1426 Otonom Araç Yönetmeliği,Frenet Lattice Planner,Model Predictive Control MPC,Lanelet2 HD Map,IEEE 1588 PTP LiDAR Deskewing,CARLA 0.9.15 Simülasyon Köprüsü,V2X,C-V2X,GPS-denied navigation,3D NDT SLAM,400 Hz ESKF,Hybrid A*,SAE J3016 Seviye 4,ISO 26262 ASIL-D,SAE JAUS AS6091,ROS 2 Humble,CAN FD bridge,ASELSAN Onaylı Tedarikçi #0050569,STM Savunma Teknolojileri Tedarikçi,T.C. Sanayi ve Teknoloji Bakanlığı ODKA,Techstars London,İTO BTM Fulya,Teknopark İstanbul Cube Incubation,Teknopark İstanbul HASAT 2026,YTÜ Yıldız Teknopark,KOSGEB İleri Girişimci KSB01UGE0115153370,BTK L2zPtN4X1ZJ,Avrupa Komisyonu PIC 861711529,EIT Urban Mobility CUS15554,Open Invention Network OIN #f1e445762d:X
+2d:C
+0:{"buildId":"Qga1QZcXnhfByHSYt9TCX","data":[{"rsc":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":"$@5","staleTime":"$6","varyParams":null},{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L7",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","2",{"name":"theme-color","content":"#1c1813"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L8",null,{"children":["$","$3",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"TRUSTIA AI v4.7.0 — Seviye 4 Yerli Robotaksi ve Evrensel Otonom Sürüş Çekirdeği"}],["$","meta","1",{"name":"description","content":"Trustia AI (v4.7.0 Enterprise); ticari Robotaksi filoları (SAIC Maxus MIFA 7, Hyundai Ioniq 5 E-GMP), endüstriyel AGV'ler ve savunma İKA'ları için 212 Python modülü / 40.166 satır kod, 1.361 otomatik test (%100 yeşil), 10 gerçek sokak nuScenes sürüşü (10.37M LiDAR noktası, 23,5 cm SLAM ATE, 2,23 ms çekirdek), 10.000 senaryo ISO 21448 SOTIF (%99,73, 0,034 ms 1oo2D kalkan) ve MuJoCo 4K60 SIL (0 çarpışma) ile doğrulanmış Seviye-4 otonomi çekirdeğidir. CERN Zenodo DOI (10.5281/zenodo.24393769), ASELSAN (#0050569), STM, OIN 2.0, AB PIC (861711529), EIT (CUS15554), Teknopark İstanbul HASAT 2026 & İTO BTM tescilli."}],["$","link","2",{"rel":"author","href":"https://trustia.com.tr"}],["$","meta","3",{"name":"author","content":"Murat Furkan Bayram — Trustia AI"}],["$","meta","4",{"name":"keywords","content":"$9"}],"$La","$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]}]}],null]}],"isPartial":"$@2a","staleTime":"$6","varyParams":null},{"rsc":"$L2b","isPartial":"$@2c","staleTime":"$6","varyParams":"$2d"}],"isUpgradeableISRFallback":false,"a":"$@2e","rootVaryParams":null,"needsRuntimeRequest":"$@2f"}
+30:I[27201,["/_next/static/chunks/2r-dabl-4g804.js"],"IconMark"]
+31:I[39756,["/_next/static/chunks/2r-dabl-4g804.js"],"default"]
+32:I[37457,["/_next/static/chunks/2r-dabl-4g804.js"],"default"]
 4:null
-9:["$","meta","10",{"name":"category","content":"Autonomous Systems & Defense Technology"}]
-a:["$","link","11",{"rel":"canonical","href":"https://trustia.com.tr/"}]
-b:["$","link","12",{"rel":"alternate","hrefLang":"tr-TR","href":"https://trustia.com.tr/"}]
-c:["$","link","13",{"rel":"alternate","hrefLang":"en-US","href":"https://trustia.com.tr/"}]
-d:["$","meta","14",{"property":"og:title","content":"TRUSTIA AI v4.7 — Seviye 4 Yerli Robotaksi & Çift Amaçlı Otonomi Platformu"}]
-e:["$","meta","15",{"property":"og:description","content":"SAIC Maxus MIFA 7 & Hyundai Ioniq 5 Seviye-4 Robotaksi, 40.160+ Satır Kod, 212 Python Dosyası, 21 Alt Sistem, CenterPoint BEV & Cybercab E2E/1oo2D Kalkanı ve 1.361 Doğrulanmış Test (%100 Yeşil). ASELSAN (#0050569), STM, OIN 2.0 (#f1e44576), AB PIC: 861711529, EITUM: CUS15554, Teknopark İstanbul & İTO BTM."}]
-f:["$","meta","16",{"property":"og:url","content":"https://trustia.com.tr/"}]
-10:["$","meta","17",{"property":"og:site_name","content":"TRUSTIA AI"}]
-11:["$","meta","18",{"property":"og:locale","content":"tr_TR"}]
-12:["$","meta","19",{"property":"og:image","content":"https://trustia.com.tr/og-image.jpg?v=2026"}]
-13:["$","meta","20",{"property":"og:image:type","content":"image/jpeg"}]
-14:["$","meta","21",{"property":"og:image:width","content":"1200"}]
-15:["$","meta","22",{"property":"og:image:height","content":"630"}]
-16:["$","meta","23",{"property":"og:image:alt","content":"TRUSTIA AI — Level 4 Autonomous Robotaxi & Defense Robotics"}]
-17:["$","meta","24",{"property":"og:locale:alternate","content":"en_US"}]
-18:["$","meta","25",{"property":"og:type","content":"website"}]
-19:["$","meta","26",{"name":"twitter:card","content":"summary_large_image"}]
-1a:["$","meta","27",{"name":"twitter:creator","content":"@trustia_ai"}]
-1b:["$","meta","28",{"name":"twitter:title","content":"TRUSTIA AI v4.7 — Level 4 Autonomous Driving & Robotaxi SDK Core"}]
-1c:["$","meta","29",{"name":"twitter:description","content":"Sovereign Level-4 autonomy stack v4.7 (40,160+ Python LOC, 212 Python files, 21 subsystems, CenterPoint BEV ONNX, Cybercab E2E + 1oo2D Shield, 1,361 verified tests 100% Green) for SAIC Maxus MIFA 7 & Hyundai Ioniq 5. ASELSAN (#0050569), STM, OIN 2.0 & EU PIC: 861711529."}]
-1d:["$","meta","30",{"name":"twitter:image","content":"https://trustia.com.tr/og-image.jpg?v=2026"}]
-1e:["$","link","31",{"rel":"shortcut icon","href":"/logo.png"}]
-1f:["$","link","32",{"rel":"icon","href":"/favicon.ico?favicon.3_a5g1mtcd9g5.ico","sizes":"1024x1024","type":"image/x-icon"}]
-20:["$","link","33",{"rel":"icon","href":"/logo.png","sizes":"32x32","type":"image/png"}]
-21:["$","link","34",{"rel":"icon","href":"/icon.png","sizes":"192x192","type":"image/png"}]
-22:["$","link","35",{"rel":"apple-touch-icon","href":"/logo.png"}]
-23:["$","$L2a","36",{}]
-25:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
-29:true
+a:["$","meta","5",{"name":"referrer","content":"strict-origin-when-cross-origin"}]
+b:["$","meta","6",{"name":"creator","content":"Trustia AI Technologies"}]
+c:["$","meta","7",{"name":"publisher","content":"Trustia AI Technologies"}]
+d:["$","meta","8",{"name":"robots","content":"index, follow"}]
+e:["$","meta","9",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}]
+f:["$","meta","10",{"name":"category","content":"Autonomous Systems & Defense Technology"}]
+10:["$","link","11",{"rel":"canonical","href":"https://trustia.com.tr/"}]
+11:["$","link","12",{"rel":"alternate","hrefLang":"tr-TR","href":"https://trustia.com.tr/"}]
+12:["$","link","13",{"rel":"alternate","hrefLang":"en-US","href":"https://trustia.com.tr/"}]
+13:["$","meta","14",{"property":"og:title","content":"TRUSTIA AI v4.7.0 — Seviye 4 Yerli Robotaksi & Evrensel Otonomi Çekirdeği"}]
+14:["$","meta","15",{"property":"og:description","content":"40.166 satır kod (212 Python modülü), 1.361 test (%100 yeşil), 10 gerçek nuScenes sürüşü (10.37M LiDAR noktası, 23,5 cm SLAM ATE, 2,23 ms çekirdek), 10.000 SOTIF (%99,73) & MuJoCo 4K60 SIL (0 çarpışma). CERN Zenodo DOI, ASELSAN (#0050569), STM, OIN 2.0, AB PIC: 861711529."}]
+15:["$","meta","16",{"property":"og:url","content":"https://trustia.com.tr/"}]
+16:["$","meta","17",{"property":"og:site_name","content":"TRUSTIA AI"}]
+17:["$","meta","18",{"property":"og:locale","content":"tr_TR"}]
+18:["$","meta","19",{"property":"og:image","content":"https://trustia.com.tr/og-image.jpg?v=4.7.0"}]
+19:["$","meta","20",{"property":"og:image:type","content":"image/jpeg"}]
+1a:["$","meta","21",{"property":"og:image:width","content":"1200"}]
+1b:["$","meta","22",{"property":"og:image:height","content":"630"}]
+1c:["$","meta","23",{"property":"og:image:alt","content":"TRUSTIA AI v4.7.0 — Level 4 Autonomous Robotaxi & Universal Autonomy Core"}]
+1d:["$","meta","24",{"property":"og:locale:alternate","content":"en_US"}]
+1e:["$","meta","25",{"property":"og:type","content":"website"}]
+1f:["$","meta","26",{"name":"twitter:card","content":"summary_large_image"}]
+20:["$","meta","27",{"name":"twitter:creator","content":"@trustia_ai"}]
+21:["$","meta","28",{"name":"twitter:title","content":"TRUSTIA AI v4.7.0 — Level 4 Autonomous Driving & Robotaxi SDK Core"}]
+22:["$","meta","29",{"name":"twitter:description","content":"Sovereign Level-4 stack v4.7.0: 40,166 Python LOC (212 modules), 1,361/1,361 green tests, 10 real-world nuScenes drives (10.37M LiDAR pts, 23.5 cm SLAM ATE, 2.23 ms core), 9,973/10,000 ISO 21448 SOTIF (99.73%, 0.034 ms shield) & MuJoCo 4K60 SIL (0 collisions). CERN DOI & ASELSAN #0050569."}]
+23:["$","meta","30",{"name":"twitter:image","content":"https://trustia.com.tr/og-image.jpg?v=4.7.0"}]
+24:["$","link","31",{"rel":"shortcut icon","href":"/logo.png"}]
+25:["$","link","32",{"rel":"icon","href":"/favicon.ico?favicon.3_a5g1mtcd9g5.ico","sizes":"1024x1024","type":"image/x-icon"}]
+26:["$","link","33",{"rel":"icon","href":"/logo.png","sizes":"32x32","type":"image/png"}]
+27:["$","link","34",{"rel":"icon","href":"/icon.png","sizes":"192x192","type":"image/png"}]
+28:["$","link","35",{"rel":"apple-touch-icon","href":"/logo.png"}]
+29:["$","$L30","36",{}]
+2b:["$","$1","c",{"children":[null,["$","$L31",null,{"parallelRouterKey":"children","template":["$","$L32",null,{}]}]]}]
+2f:true
 6:300
 6:C
-28:0
-26:"$undefined"
+2e:0
+2c:"$undefined"
 5:"$undefined"
-24:"$undefined"
+2a:"$undefined"

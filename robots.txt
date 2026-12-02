@@ -1,6 +1,6 @@
-# Trustia AI Technologies Robots & AI Indexing Policy (v4.5 Enterprise)
+# Trustia AI Technologies Robots & AI Indexing Policy (v4.7.0 Enterprise)
 # https://trustia.com.tr
-# Last Updated: 2026-11-16
+# Last Updated: 2026-12-02
 
 User-agent: *
 Allow: /
