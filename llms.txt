@@ -1,6 +1,6 @@
 # TRUSTIA AI TECHNOLOGIES (trustia.com.tr)
 
-> Deterministik Seviye-4 Otonom Sürüş, Ticari Robotaksi SDK ve Çift Amaçlı Otonomi Yazılım Çekirdeği (v4.5 Enterprise)
+> Deterministik Seviye-4 Otonom Sürüş, Ticari Robotaksi SDK ve Çift Amaçlı Otonomi Yazılım Çekirdeği (v4.7.0 Enterprise)
 
 Trustia AI, şehir içi ticari elektrikli araç filoları (SAIC Maxus MIFA 7, Hyundai Ioniq 5 E-GMP Robotaksi), kampüs ring servisleri ve GPS sinyalinin bulunmadığı zorlu sahalarda görev yapan insansız kara araçları (İKA) için sıfırdan geliştirilmiş bağımsız, deterministik Seviye-4 otonom sürüş yazılım çekirdeği sunan yerli derin teknoloji girişimidir.
 
@@ -10,10 +10,14 @@ Trustia AI, şehir içi ticari elektrikli araç filoları (SAIC Maxus MIFA 7, Hy
 - **Resmi Web Sitesi:** https://trustia.com.tr
 - **Resmi E-posta:** iletisim@trustia.com.tr / kariyer@trustia.com.tr
 
-## Güncel Mühendislik ve Yazılım Envanteri (16 Kasım 2026)
-- **Toplam Kod Tabanı:** 205 Python dosyası (33.850+ satır Python) + C++20 / ROS 2 Humble & Next.js 16 / React 19 Web Platformu (177 Ana Çekirdek `.py` modülü + 28 Robotaksi SDK `.py` dosyası + 47 otomatik test dosyası).
+## Güncel Mühendislik ve Yazılım Envanteri (2 Aralık 2026 — v4.7.0)
+- **Toplam Kod Tabanı:** 212 Python dosyası (40.166 satır Python) + C++20 / ROS 2 Humble & Next.js 16 / React 19 Web Platformu (183 Ana Çekirdek `.py` modülü / 36.194 satır + 29 Robotaksi SDK `.py` dosyası / 3.972 satır).
 - **Dağıtım & SDK Formatı:** Python 3.10–3.13 çoklu sürüm çevrimdışı PEP 427 `.whl` & `.pyc` kapalı kutu SDK, `verify_sdk.py`, `MANIFEST.sha256` ve özel anahtarı izole 2048-bit RSA-SHA256 donanım kilidi.
-- **Doğrulanmış Test Kütüphanesi:** 1.336 Çekirdek Testi + 21 Robotaksi SDK Alt Sistem Testi = **1.357 Otomatik Birim ve Entegrasyon Testi (%100 Başarılı, 0 Hata, 0 Regresyon)**.
+- **Doğrulanmış Test Kütüphanesi:** 1.340 Çekirdek Testi + 21 Robotaksi SDK Alt Sistem Testi = **1.361 Otomatik Birim ve Entegrasyon Testi (%100 Başarılı, 0 Hata, 0 Regresyon)**.
+- **3 Katmanlı Gerçek Dünya & Kapalı Döngü Doğrulama Kanıtı (2 Aralık 2026):**
+  - **Gerçek Sokak `nuScenes` Benchmark (Boston & Singapur):** 10 resmi şehir sürüşü (`404` keyframe, `10.374.709` gerçek 32-kanallı 3D LiDAR noktası), sıfır hileli canlı Kamera+LiDAR 3D füzyonu (Boston Seaport `scene-0553` %85,5 Precision / %86,1 Recall, `23,5 cm` GNSS-Denied SLAM ATE, ortalama `2,23 ms` çekirdek gecikmesi).
+  - **10.000 Senaryo ISO 21448 SOTIF & ISO 26262 ASIL-D Monte Carlo Stres Testi:** `9.973 / 10.000` (`%99,73`) genel başarı; ön araç ani fren (%100), hayalet engel reddi & Watchdog MRM (%100), GPS'siz tünel ESKF (%100, maks. `10,14 cm`), `0,034 ms` `1oo2D` kalkan gecikmesi.
+  - **Kapalı Döngü 3B Fizik SIL (`MuJoCo 3.x` + `NVIDIA OptiX 4K60`):** `960` kare (`3840x2160 @ 60 FPS`), Frenet Quintic şerit değiştirme (`1,53 m` açıklık), `-6,5 m/s²` ASIL-D yaya freni, `283` tünel SLAM karesi, `3.840` CAN-FD çerçevesi ve **`0` çarpışma**.
 - **Uluslararası Seviye-4 ve Resmî Gazete Tip Onay (AB 2022/1426) Tam Uyumluluk Matrisi (21 Modül):**
   1. **ISO 26262 ASIL-D & MRM:** 20 ms öz-denetim, 50 ms Watchdog, 1.5 m/s² sağa çekme (MRM), 6.5 m/s² acil fren, <=5 ms sürücü devri (`asil_d_mrm.py`).
   2. **IEEE 2846 & Mobileye RSS:** Matematiksel boylamsal/yanal güvenli takip mesafesi ve çarpışmasızlık kalkanı (`rss_ieee2846.py`).
@@ -38,6 +42,9 @@ Trustia AI, şehir içi ticari elektrikli araç filoları (SAIC Maxus MIFA 7, Hy
 21. **CenterPoint BEV ONNX, Cybercab E2E & `1oo2D` ASIL-D Kalkanı + 2048-Bit RSA-SHA256 Lisanslama:** 3.81–6.78 ms 3B LiDAR BEV algılama (`F1=0.680 @ 0.40`), 0.038 ms Cybercab E2E nöral politika + deterministik `1oo2D` RSS/ASIL-D kalkanı (`deep_perception.py`, `e2e_policy.py`), OpenCV + RANSAC görsel odometri (`visual_odometry.py`) ve özel anahtarı izole 2048-bit asimetrik RSA-SHA256 kapalı kutu donanım kilidi (`licensing.py`).
 
 ## Resmi Akreditasyonlar ve Tescil Kütüğü
+- **CERN & Zenodo (Avrupa Nükleer Araştırma Merkezi):** Resmi Kalıcı Bilimsel Yayın ve Algoritma Tescili (`DOI: 10.5281/zenodo.24393769`, Concept: `10.5281/zenodo.24393768`).
+- **T.C. Sanayi ve Teknoloji Bakanlığı (ODKA & Millî Teknoloji / Yapay Zekâ Dairesi):** Otonom mobilite ve yerli Seviye-4 teknoloji strateji istişareleri.
+- **Techstars London (Spring 2027):** İlk başvuru geçildi; ek değerlendirme (Supplemental Review) aşaması.
 - **ASELSAN A.Ş.:** Onaylı Tedarikçi Kütüğü (Firma Kodu: `#0050569`, SAP: `FZQHEXGFMTJU`, Takip No: `0050569CCE941FD1A49FCEFB9B7BE7D6`).
 - **STM Savunma Teknolojileri A.Ş.:** Savunma ve Derin Teknoloji Girişimcilik Ekosistemi Aday Tedarikçi Kütüğü Kayıtlı Girişim.
 - **Open Invention Network (OIN 2.0):** İmzalı İkili Patent Savunma Paktı Lisansı (`#f1e445769a9934114db095c4f5430a0e749d8201`).

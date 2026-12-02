@@ -1,15 +1,18 @@
-# TRUSTIA AI TECHNOLOGIES — COMPREHENSIVE ARCHITECTURAL & REGULATORY REFERENCE (v4.5 Enterprise)
+# TRUSTIA AI TECHNOLOGIES — COMPREHENSIVE ARCHITECTURAL & REGULATORY REFERENCE (v4.7.0 Enterprise)
 
 ## 1. Executive Summary & Transparent Governance
 Trustia AI Technologies is an independent autonomous driving software company founded and 100% owned by Murat Furkan Bayram (Founder & Systems Architect), headquartered in Istanbul, Turkey (ITO BTM Fulya Deep-Tech Campus & Teknopark Istanbul Cube Incubation). Trustia operates as a Tier-2 Sovereign Autonomy Software & Closed-Box SDK Provider for commercial electric vehicle fleets (SAIC Maxus MIFA 7 and Hyundai Ioniq 5 E-GMP Robotaxis), campus autonomous shuttles, defense robotics (UGVs), and heavy industrial logistics (AGVs).
 
-## 2. Verified Codebase & Test Inventory (November 16, 2026)
-- **Total Engineering Volume:** 205 Python files (33,850+ lines) plus C++20, ROS 2 Humble, and Next.js 16 web platform (47 automated test suites).
-  - **Main Autonomy Core (`01_Trustia_Otonom_Yazilim_Core`):** 177 Python files (including 46 pytest suites, CenterPoint BEV ONNX, Cybercab E2E Policy & `1oo2D` Shield, 7-DOF EKF tracking, 3s trajectory prediction, OpenCV visual odometry).
-  - **Commercial Robotaxi SDK (`02_Trustia_Robotaxi_SDK`):** 36 tracked files (28 Python / 21 verified subsystems) packaged as Python 3.10–3.13 multi-version offline `.whl` & 2048-bit asymmetric RSA-SHA256 hardware-locked `.pyc` closed-box bytecode (signing private key isolated from customer builds).
+## 2. Verified Codebase, Real-World Benchmarks & Test Inventory (December 2, 2026)
+- **Total Engineering Volume:** 212 Python files (40,166 lines of Python) plus C++20, ROS 2 Humble, and Next.js 16 web platform.
+  - **Main Autonomy Core (`01_Trustia_Otonom_Yazilim_Core`):** 183 Python files / 36,194 LOC (CenterPoint BEV ONNX, Cybercab E2E Policy & `1oo2D` Shield, 7-DOF EKF tracking, 3s trajectory prediction, OpenCV visual odometry, closed-loop RTX/MuJoCo bridge).
+  - **Commercial Robotaxi SDK (`02_Trustia_Robotaxi_SDK`):** 29 Python files / 3,972 LOC (21 verified subsystems) packaged as Python 3.10–3.13 multi-version offline `.whl` & 2048-bit asymmetric RSA-SHA256 hardware-locked `.pyc` closed-box bytecode (signing private key isolated from customer builds).
 - **Automated Verification:**
-  - **1,336 Core Unit & Integration Tests:** 100% pass rate (`1336 passed, 0 failed`).
-  - **21 Robotaxi SDK Subsystem Tests:** 100% pass rate (`21/21 passed`, `1,357` total tests).
+  - **1,340 Core Unit & Integration Tests:** 100% pass rate (`1340 passed, 0 failed`).
+  - **21 Robotaxi SDK Subsystem Tests:** 100% pass rate (`21/21 passed`, `1,361` total tests).
+  - **Real-World `nuScenes` Benchmark (Boston & Singapore):** 10 urban robotaxi drives (`404` keyframes, `10,374,709` real 32-beam 3D LiDAR points); Boston Seaport `scene-0553` `85.5%` Precision / `86.1%` Recall, `23.5 cm` GNSS-denied SLAM ATE, `2.23 ms` mean (`2.61 ms` P99) core latency.
+  - **10,000-Scenario ISO 21448 SOTIF & ISO 26262 ASIL-D Stress Test:** `9,973 / 10,000` (`99.73%`) overall pass rate; `100%` cut-in, `100%` phantom rejection & Watchdog MRM, `100%` GNSS-denied tunnel ESKF (`max 10.14 cm` drift), `0.034 ms` mean `1oo2D` shield latency.
+  - **Closed-Loop 3D Physics SIL (`MuJoCo 3.x` + `NVIDIA OptiX 4K60`):** `960` frames (`3840x2160 @ 60 FPS`), `1.53 m` Frenet Quintic lane-change clearance, `-6.5 m/s²` ASIL-D pedestrian E-Stop (`1.08 m` stop distance), `3,840` CAN-FD frames, **`0` collisions**.
   - **0 External Black-Box Runtime Dependencies:** 100% sovereign mathematical implementation.
 
 ## 3. Complete 21-Module International Level-4 Robotaxi & EU 2022/1426 Compliance Matrix
@@ -36,6 +39,9 @@ Trustia AI Technologies is an independent autonomous driving software company fo
 21. **CenterPoint BEV ONNX, Cybercab E2E Policy & `1oo2D` ASIL-D Safety Shield + 2048-Bit RSA-SHA256 Licensing (`deep_perception.py`, `e2e_policy.py`, `visual_odometry.py`, `licensing.py`):** CenterPoint 3D BEV ONNX perception (3.81–6.78 ms, F1 = 0.680 @ 0.40), 0.038 ms Cybercab End-to-End neural policy strictly bounded by a deterministic `1oo2D` ASIL-D/RSS Safety Shield, 7-DOF EKF tracking + 3s trajectory prediction, OpenCV optical-flow visual odometry, and 2048-bit asymmetric RSA-SHA256 closed-box hardware licensing with private signing keys isolated from customer deliveries.
 
 ## 4. Official Corporate Accreditations & Registries
+- **CERN & Zenodo:** Permanent Scientific Publication & Algorithm Record (`DOI: 10.5281/zenodo.24393769`, Concept: `10.5281/zenodo.24393768`).
+- **Ministry of Industry & Technology (Turkey):** Official consultations with ODKA & AI Directorate on sovereign Level-4 autonomy.
+- **Techstars London (Spring 2027):** Passed initial screening; currently in Supplemental Review stage.
 - **ASELSAN A.Ş.:** Approved Supplier Registry — Company Code: `#0050569`, SAP Code: `FZQHEXGFMTJU` (`TRUSTIA_ADMIN`), Tracking ID: `0050569CCE941FD1A49FCEFB9B7BE7D6` (Approved Categories: Software Development, Systems Integration, Land Platform Integration) + Axcelerate AGM.
 - **STM Savunma Teknolojileri A.Ş.:** Defense and Deep-Tech Entrepreneurship Ecosystem Registered Candidate Supplier.
 - **Open Invention Network (OIN 2.0):** Executed Bilateral Patent Non-Aggression License (`#f1e445769a9934114db095c4f5430a0e749d8201`).
