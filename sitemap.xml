@@ -4,7 +4,7 @@
   <!-- 1. Home / Ana Sayfa -->
   <url>
     <loc>https://trustia.com.tr/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://trustia.com.tr/" />
@@ -14,7 +14,7 @@
   <!-- 2. Level 4 Robotaxi Showcase (SAIC Maxus MIFA 7 & Hyundai Ioniq 5) -->
   <url>
     <loc>https://trustia.com.tr/robotaxi/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://trustia.com.tr/robotaxi/" />
@@ -24,7 +24,7 @@
   <!-- 3. About Us / Hakkımızda -->
   <url>
     <loc>https://trustia.com.tr/hakkimizda/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://trustia.com.tr/hakkimizda/" />
@@ -34,7 +34,7 @@
   <!-- 4. Contact & Headquarters / İletişim -->
   <url>
     <loc>https://trustia.com.tr/iletisim/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://trustia.com.tr/iletisim/" />
